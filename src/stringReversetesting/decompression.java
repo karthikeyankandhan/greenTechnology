@@ -37,6 +37,7 @@ public class decompression {
 				i--;
 			}
 			
+			
 			System.out.println(output);
 		}
 	}
